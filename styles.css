@@ -29,6 +29,8 @@
     --outsider: #FF7A59;
     --hottake: #FFB23D;
     --samebrain: #C59BFF;
+    --kingscup: #FF6FA8;
+    --splitrooms: #3DD6C6;
 
     --font-display: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
     --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -379,6 +381,8 @@ p { margin: 0; }
 .game.outsider { --game: var(--outsider); }
 .game.hottake { --game: var(--hottake); }
 .game.samebrain { --game: var(--samebrain); }
+.game.kingscup { --game: var(--kingscup); }
+.game.splitrooms { --game: var(--splitrooms); }
 
 .game-meta {
     display: flex;

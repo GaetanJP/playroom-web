@@ -10,7 +10,7 @@ Google Sheet.
 ## What's here
 
 ```
-index.html              Landing page: hero, the four games, how it works, Party Pass, sign-up
+index.html              Landing page: hero, the six games, how it works, Party Pass, sign-up
 privacy/index.html      Privacy policy (App Store "Privacy Policy URL")
 support/index.html      Support: FAQ + contact (App Store "Support URL")
 404.html                Not-found page, and the landing page for invite links (/join/ABCDE)
