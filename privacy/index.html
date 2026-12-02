@@ -34,13 +34,12 @@
 
     <main id="main" class="doc">
         <h1>Privacy Policy</h1>
-        <p class="updated">Effective December 1, 2026</p>
+        <p class="updated">Effective December 2, 2026</p>
 
         <div class="summary">
             <strong>The short version</strong>
             <ul>
-                <li>You don't need an account. Playroom gives your device an anonymous guest id.</li>
-                <li>Email is optional, and only used to save and restore your Party Pass.</li>
+                <li>There are no accounts. Playroom gives your device an anonymous guest id.</li>
                 <li>No tracking, no analytics, no ads. We don't sell or share your data.</li>
                 <li>Rooms and everything said in them are deleted automatically.</li>
             </ul>
@@ -57,8 +56,8 @@
         <p>When you start or join a room we store the nickname and colour you choose, and what you enter while you play: Fishbowl words, clues, votes, ratings and answers. Other players in that room see this, as the games require. It is not used for anything else.</p>
         <p>In Same Brain, to decide whether two different answers mean the same thing (for example "NYC" and "New York City"), our server may send the prompt and the two answers, without names or any id, to Anthropic's Claude AI. It is used only to return that one comparison.</p>
 
-        <h3>Your email, only if you choose to add one</h3>
-        <p>You can add an email in Settings → Party Pass so a purchase survives a lost or reset phone. We use it to send you one-time sign-in codes and to restore your pass. We don't send marketing to it and don't share it.</p>
+        <h3>Reports and blocks</h3>
+        <p>If you report a player, we store your guest id and theirs, their nickname, the room's id and game, the reason you picked and anything you write in the report. Only we can see it, and we use it only to review the report and act on it. If you block a player, we store both guest ids and their nickname, so the two of you can't end up in the same room. They aren't told.</p>
 
         <h3>Purchase records</h3>
         <p>If you buy Party Pass, Apple handles the payment. We never see your card or billing details. Apple and our purchase-verification provider, RevenueCat, tell us that a purchase happened, and we store a record linked to your user id: the product, the store, whether it was a test (sandbox) or real purchase, the purchase date and when we verified it. That record is what unlocks Party Pass for you and for the rooms you host.</p>
@@ -78,14 +77,15 @@
         <ul>
             <li><strong>Rooms</strong>, including nicknames and everything entered during games, are cleaned up automatically: a room is deleted a few hours after its last activity (currently 6 hours), and within minutes after it's closed. Finished game state is cleared sooner.</li>
             <li><strong>Abuse-protection notes</strong> are deleted after one day.</li>
-            <li><strong>Your guest id, optional email and purchase record</strong> are kept so your Party Pass keeps working, until you ask us to delete them.</li>
+            <li><strong>Reports</strong> are deleted after 90 days at most. <strong>Blocks</strong> are kept until you unblock the player in Settings or ask us to delete them.</li>
+            <li><strong>Your guest id and purchase record</strong> are kept so your Party Pass keeps working, until you ask us to delete them.</li>
             <li><strong>Website sign-ups</strong> are kept until you ask to be removed, or until we stop sending updates.</li>
         </ul>
 
         <h2>Who processes data for us</h2>
         <p>We use a small number of service providers, only to run Playroom:</p>
         <ul>
-            <li><strong>Supabase</strong> hosts our database, sign-in (including sending sign-in code emails) and server functions.</li>
+            <li><strong>Supabase</strong> hosts our database, anonymous sign-in and server functions.</li>
             <li><strong>RevenueCat</strong> verifies App Store purchases.</li>
             <li><strong>Anthropic</strong> compares Same Brain answers (the prompt and answer text only, no names or ids), as described above.</li>
             <li><strong>Apple</strong> processes App Store payments under Apple's own privacy policy.</li>
@@ -103,7 +103,7 @@
         <h2>Your choices and rights</h2>
         <ul>
             <li><strong>Play without giving us anything.</strong> No account, no email, no real name needed.</li>
-            <li><strong>Access or delete your data.</strong> Email us, from the address you added in the app if you added one, and we'll tell you what we hold or delete it. If you never added an email, we have nothing that identifies you; "Reset this device" in Settings disconnects your device from its guest id, and rooms expire on their own. Deleting a purchase record removes Party Pass from that user id; Apple keeps its own record of the purchase, so Restore Purchases still works with the same Apple ID.</li>
+            <li><strong>Access or delete your data.</strong> Email us and we'll help. The app doesn't hold your name or email, so for a purchase record tell us roughly when you bought Party Pass so we can find it. "Reset this device" in Settings disconnects your device from its guest id, and rooms expire on their own. Deleting a purchase record removes Party Pass from that user id; Apple keeps its own record of the purchase, so Restore Purchases still works with the same Apple ID.</li>
             <li><strong>Leave the update list</strong> at any time by replying to any email or writing to us.</li>
         </ul>
         <p>Depending on where you live (for example under Canada's PIPEDA, the GDPR in Europe or state laws in the US), you may have further rights to access, correct, port or delete your data, or to complain to a data-protection authority. We'll honour those requests.</p>
